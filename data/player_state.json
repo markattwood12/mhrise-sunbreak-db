@@ -15,7 +15,8 @@
     {"base": "Kaiser Vambraces X", "add_skills": {"Evade Extender": 1}},
     {"base": "Silver Solcoil", "slots": [4, 1, 1]},
     {"base": "Tempest Hakama", "add_skills": {"Handicraft": 1}},
-    {"base": "Risen Kaiser Mail", "add_skills": {"Element Exploit": 1}}
+    {"base": "Risen Kaiser Mail", "add_skills": {"Element Exploit": 1}},
+    {"base": "Silver Solbraces", "add_skills": {"Paralysis Resistance": 1}, "slots": [4, 2, 1]}
   ],
   "decoration_limits": {"Sprinter Jewel+ 4": 1, "Physique Jewel+ 4": 1},
   "preferred_skills": {
