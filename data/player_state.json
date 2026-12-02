@@ -20,7 +20,7 @@
     {"base": "Nargacuga Coil X", "add_skills": {"Stamina Surge": 1}},
     {"base": "Tempest Crown", "add_skills": {"Element Exploit": 1}}
   ],
-  "decoration_limits": {"Sprinter Jewel+ 4": 1, "Physique Jewel+ 4": 1},
+  "decoration_limits": {"Sprinter Jewel+ 4": 1, "Physique Jewel+ 4": 1, "Expert Jewel+ 4": 0},
   "preferred_skills": {
     "core": {"Weakness Exploit": 3, "Critical Boost": 3, "Critical Eye": 7},
     "mobility": {"Evade Extender": 3, "Marathon Runner": 3, "Constitution": 5}
