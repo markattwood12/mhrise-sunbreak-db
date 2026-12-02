@@ -18,7 +18,7 @@
     {"base": "Risen Kaiser Mail", "add_skills": {"Element Exploit": 1}},
     {"base": "Silver Solbraces", "add_skills": {"Paralysis Resistance": 1}, "slots": [4, 2, 1]},
     {"base": "Nargacuga Coil X", "add_skills": {"Stamina Surge": 1}},
-    {"base": "Tempest Crown", "add_skills": {"Defense Boost": 1, "Spiribird's Call": 1, "Blast Resistance": 1}}
+    {"base": "Tempest Crown", "add_skills": {"Attack Boost": 1}, "defense": -12}
   ],
   "decoration_limits": {"Sprinter Jewel+ 4": 1, "Physique Jewel+ 4": 1},
   "preferred_skills": {
