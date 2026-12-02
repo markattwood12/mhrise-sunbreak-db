@@ -6,8 +6,8 @@
   "master_rank": 70,
   "anomaly_research_level": 130,
   "cleared": ["Amatsu", "Violet Mizutsune", "Primordial Malzeno"],
-  "talisman": {"skills": {"Wirebug Whisperer": 3, "Constitution": 2}, "slots": [2]},
-  "other_talismans": [{"skills": {"Weakness Exploit": 2, "Constitution": 1}, "slots": [2]}],
+  "talisman": {"skills": {"Weakness Exploit": 2, "Wirebug Whisperer": 2}, "slots": [2]},
+  "other_talismans": [{"skills": {"Wirebug Whisperer": 3, "Constitution": 2}, "slots": [2]}, {"skills": {"Weakness Exploit": 2, "Constitution": 1}, "slots": [2]}],
   "owned_armor": ["Onmyo Toukan", "Tempest Robe", "Tempest Hakama"],
   "qurious_armor": [
     {"base": "Kaiser Crown X", "add_skills": {"Evade Extender": 1}},
