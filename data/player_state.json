@@ -21,7 +21,7 @@
     {"base": "Tempest Crown", "add_skills": {"Element Exploit": 1}}
   ],
   "owned_materials": ["Anomaly Jewel"],
-  "decoration_limits": {"Sprinter Jewel+ 4": 1, "Physique Jewel+ 4": 1, "Expert Jewel+ 4": 0},
+  "decoration_limits": {"Sprinter Jewel+ 4": 1, "Physique Jewel+ 4": 1, "Expert Jewel+ 4": 0, "Hard Bolt Jewel+ 4": 1, "Hard Frost Jewel+ 4": 1, "Hard Stream Jewel+ 4": 1, "Hard Blaze Jewel+ 4": 1},
   "preferred_skills": {
     "core": {"Weakness Exploit": 3, "Critical Boost": 3, "Critical Eye": 7},
     "mobility": {"Evade Extender": 3, "Marathon Runner": 3, "Constitution": 5}
