@@ -28,6 +28,6 @@
   },
   "pool_filters": {
     "armor_exclude_file": "data/progress/excluded_mr70.json",
-    "decoration_exclude_file": "data/progress/excluded_decorations_mr70.json"
+    "decoration_exclude_file": "data/progress/excluded_decorations_research210.json"
   }
 }
