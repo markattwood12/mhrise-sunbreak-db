@@ -1,10 +1,10 @@
 {
-  "_note": "Mark's progress as of 2026-11-26. Update as things change; build requests should start from this.",
+  "_note": "Mark's progress as of 2026-12-07. Update as things change; build requests should start from this.",
   "weapon_type": "Dual Blades",
   "build_style": "elemental",
   "weapons": ["Silver Slicers", "Mud Shredders", "Magma Shredders", "Double Discharge", "Daora's Ventus"],
   "master_rank": 70,
-  "anomaly_research_level": 130,
+  "anomaly_research_level": 210,
   "cleared": ["Amatsu", "Violet Mizutsune", "Primordial Malzeno"],
   "talisman": {"skills": {"Weakness Exploit": 2, "Wirebug Whisperer": 2}, "slots": [2]},
   "other_talismans": [{"skills": {"Wirebug Whisperer": 3, "Constitution": 2}, "slots": [2]}, {"skills": {"Weakness Exploit": 2, "Constitution": 1}, "slots": [2]}],
