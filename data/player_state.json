@@ -1,9 +1,9 @@
 {
-  "_note": "Mark's progress as of 2026-12-07. Update as things change; build requests should start from this.",
+  "_note": "Mark's progress as of 2026-12-08. Update as things change; build requests should start from this.",
   "weapon_type": "Dual Blades",
   "build_style": "elemental",
   "weapons": ["Silver Slicers", "Mud Shredders", "Magma Shredders", "Double Discharge", "Daora's Ventus"],
-  "master_rank": 70,
+  "master_rank": 168,
   "anomaly_research_level": 210,
   "cleared": ["Amatsu", "Violet Mizutsune", "Primordial Malzeno"],
   "talisman": {"skills": {"Weakness Exploit": 2, "Wirebug Whisperer": 2}, "slots": [2]},
@@ -27,7 +27,7 @@
     "mobility": {"Evade Extender": 3, "Marathon Runner": 3, "Constitution": 5}
   },
   "pool_filters": {
-    "armor_exclude_file": "data/progress/excluded_mr70.json",
+    "armor_exclude_file": "data/progress/excluded_mr168.json",
     "decoration_exclude_file": "data/progress/excluded_decorations_research210.json"
   }
 }
