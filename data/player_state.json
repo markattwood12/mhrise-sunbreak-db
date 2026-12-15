@@ -1,5 +1,5 @@
 {
-  "_note": "Mark's progress as of 2026-12-14. Update as things change; build requests should start from this.",
+  "_note": "Mark's progress as of 2026-12-15. Update as things change; build requests should start from this.",
   "weapon_type": "Dual Blades",
   "build_style": "elemental",
   "weapons": ["Silver Slicers", "Mud Shredders", "Magma Shredders", "Double Discharge", "Daora's Ventus"],
@@ -7,7 +7,7 @@
   "anomaly_research_level": 222,
   "cleared": ["Amatsu", "Violet Mizutsune", "Primordial Malzeno"],
   "talisman": {"skills": {"Weakness Exploit": 2, "Wirebug Whisperer": 2}, "slots": [2]},
-  "other_talismans": [{"skills": {"Wirebug Whisperer": 3, "Constitution": 2}, "slots": [2]}, {"skills": {"Weakness Exploit": 2, "Constitution": 1}, "slots": [2]}],
+  "other_talismans": [{"skills": {"Wirebug Whisperer": 3, "Constitution": 2}, "slots": [2]}, {"skills": {"Weakness Exploit": 2, "Constitution": 1}, "slots": [2]}, {"skills": {"Weakness Exploit": 3, "Bubbly Dance": 3}, "slots": [3, 1, 1]}, {"skills": {"Weakness Exploit": 2, "Critical Eye": 2}, "slots": [2, 2, 1]}],
   "owned_armor": ["Onmyo Toukan", "Tempest Robe", "Tempest Hakama"],
   "qurious_armor": [
     {"base": "Kaiser Crown X", "add_skills": {"Evade Extender": 1}},
